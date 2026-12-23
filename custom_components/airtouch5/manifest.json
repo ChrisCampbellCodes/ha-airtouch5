@@ -1,13 +1,25 @@
 {
   "domain": "airtouch5",
   "name": "AirTouch 5",
-  "categories": ["climate.heat_pumps_air_conditioning"],
-  "codeowners": ["@danzel"],
+  "categories": [
+    "climate.heat_pumps_air_conditioning"
+  ],
+  "codeowners": [
+    "@ChrisCampbellCodes"
+  ],
   "config_flow": true,
-  "connectivity": ["network"],
-  "documentation": "https://www.home-assistant.io/integrations/airtouch5",
+  "connectivity": [
+    "network"
+  ],
+  "documentation": "https://github.com/ChrisCampbellCodes/ha-airtouch5",
   "integration_type": "hub",
   "iot_class": "local_push",
-  "loggers": ["airtouch5py"],
-  "requirements": ["airtouch5py==0.5.1"]
+  "issue_tracker": "https://github.com/ChrisCampbellCodes/ha-airtouch5/issues",
+  "loggers": [
+    "airtouch5py"
+  ],
+  "requirements": [
+    "airtouch5py==0.5.1"
+  ],
+  "version": "1.0.0"
 }
