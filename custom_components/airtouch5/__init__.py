@@ -7,7 +7,11 @@ from homeassistant.const import CONF_HOST, Platform
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import ConfigEntryNotReady
 
-PLATFORMS: list[Platform] = [Platform.CLIMATE, Platform.COVER]
+PLATFORMS: list[Platform] = [
+    Platform.BINARY_SENSOR,
+    Platform.CLIMATE,
+    Platform.COVER,
+]
 
 type Airtouch5ConfigEntry = ConfigEntry[Airtouch5SimpleClient]
 

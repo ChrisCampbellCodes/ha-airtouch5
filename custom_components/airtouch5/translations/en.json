@@ -16,6 +16,11 @@
     }
   },
   "entity": {
+    "binary_sensor": {
+      "spill": {
+        "name": "Spill"
+      }
+    },
     "climate": {
       "airtouch5": {
         "state_attributes": {

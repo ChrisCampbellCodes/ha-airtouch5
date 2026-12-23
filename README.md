@@ -24,3 +24,10 @@ It uses the same `airtouch5` domain as the built in integration, so it takes ove
 Based on `homeassistant/components/airtouch5` from Home Assistant 2026.12.2 ([9bb855bb](https://github.com/home-assistant/core/tree/9bb855bb1b7c3ac0427c71e3f6a77af9b6a27dcd/homeassistant/components/airtouch5)). Because it replaces the built in integration, it does not pick up later Home Assistant changes to it until they are copied across here.
 
 Licensed under Apache 2.0, the same as Home Assistant.
+
+## Tests
+
+```
+uv venv && uv pip install pytest-homeassistant-custom-component
+uv run pytest
+```

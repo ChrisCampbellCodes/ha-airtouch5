@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "spill": {
+        "default": "mdi:weather-windy"
+      }
+    }
+  }
+}
