@@ -11,6 +11,7 @@ PLATFORMS: list[Platform] = [
     Platform.BINARY_SENSOR,
     Platform.CLIMATE,
     Platform.COVER,
+    Platform.SENSOR,
 ]
 
 type Airtouch5ConfigEntry = ConfigEntry[Airtouch5SimpleClient]

@@ -1,12 +1,17 @@
 # AirTouch 5 with spill sensors
 
-A copy of Home Assistant's built in [AirTouch 5](https://www.home-assistant.io/integrations/airtouch5) integration with one addition: a spill sensor for each zone.
+A copy of Home Assistant's built in [AirTouch 5](https://www.home-assistant.io/integrations/airtouch5) integration with a few extra sensors.
 
-The AirTouch opens a spill zone by itself when too few dampers are open for the fan. The built in integration only reports the opening each zone is set to, so a zone can show 0% while air is coming out of it. This version adds a `binary_sensor` per zone that is on while the AirTouch is spilling into that zone.
+The AirTouch opens a spill zone by itself when too few dampers are open for the fan. The built in integration only reports the opening each zone is set to, so a zone can show 0% while air is coming out of it. This version shows when that is happening, and adds two fault sensors.
 
 | Entity | Example | Meaning |
 |---|---|---|
 | `binary_sensor.<zone>_spill` | `binary_sensor.living_spill` | on while the AirTouch has forced the zone open for spill |
+| `sensor.<ac>_spill_percentage` | `sensor.ac_1_spill_percentage` | estimate of how far the spill zone is open, 0 when nothing is spilling |
+| `binary_sensor.<zone>_battery` | `binary_sensor.master_battery` | on when the zone's temperature sensor battery is low (zones with a sensor only) |
+| `binary_sensor.<ac>_problem` | `binary_sensor.ac_1_problem` | on while the air conditioner reports an error, with the code in the `error_code` attribute |
+
+The spill percentage is worked out, since the console does not report it. While the air conditioner runs, the AirTouch keeps the dampers of the zones that are on adding up to at least one fully open damper, so the spill is whatever is missing from 100%. That holds for systems with one spill zone. With more than one spill zone the estimate reads low.
 
 Everything else behaves the same as the built in integration, and existing AirTouch 5 entities, devices and settings are kept.
 

@@ -4,6 +4,11 @@
       "spill": {
         "default": "mdi:weather-windy"
       }
+    },
+    "sensor": {
+      "spill_percentage": {
+        "default": "mdi:weather-windy"
+      }
     }
   }
 }

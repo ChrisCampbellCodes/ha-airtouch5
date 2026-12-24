@@ -37,6 +37,11 @@
       "damper": {
         "name": "Damper"
       }
+    },
+    "sensor": {
+      "spill_percentage": {
+        "name": "Spill percentage"
+      }
     }
   }
 }
